@@ -1,0 +1,10 @@
+
+/* Արագ կապ. Չի փոխում էջերի բովանդակության չափերը կամ դասավորությունը */
+.quick-contact{position:fixed;right:18px;bottom:20px;z-index:9998;display:flex;flex-direction:column;align-items:flex-end;gap:9px;pointer-events:none}
+.quick-contact__button{pointer-events:auto;display:flex;align-items:center;justify-content:center;gap:9px;min-width:144px;min-height:45px;padding:9px 14px;border-radius:999px;color:#fff!important;text-decoration:none!important;font:700 13px/1.2 Arial,sans-serif;box-shadow:0 5px 18px rgba(34,22,14,.23);transition:transform .18s,box-shadow .18s}
+.quick-contact__button:hover,.quick-contact__button:focus-visible{transform:translateX(-4px);box-shadow:0 7px 22px rgba(34,22,14,.3)}
+.quick-contact__button svg{height:22px;width:22px;flex:none}
+.quick-contact__button--whatsapp{background:#168b51}
+.quick-contact__button--viber{background:#7350a5}
+.quick-contact__button--call{background:#8a5133}
+@media(max-width:600px){.quick-contact{right:10px;bottom:12px;gap:7px}.quick-contact__button{min-width:0;width:48px;height:48px;min-height:48px;padding:10px;border-radius:50%}.quick-contact__button span{display:none}.quick-contact__button svg{width:25px;height:25px}}
