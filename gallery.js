@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const category = document.body.dataset.category;
-  const raw = window.HUSHSTONE_GALLERIES?.[category] ?? [];
+  const raw = window.HUSHART_GALLERIES?.[category] ?? [];
   const works = raw.filter(item => item && typeof item.src === 'string' && item.src.trim());
   const grid = document.getElementById('category-gallery');
   const empty = document.getElementById('gallery-empty');
@@ -118,7 +118,7 @@
     const name = document.getElementById('customer-name').value.trim();
     const phone = document.getElementById('customer-phone').value.trim();
     const message = document.getElementById('customer-message').value.trim();
-    const subject = `HushArt Armenian Top Store պատվերի հարցում — ${document.querySelector('.category-hero h1').textContent}`;
+    const subject = `HushArt պատվերի հարցում — ${document.querySelector('.category-hero h1').textContent}`;
     const body = `Անուն՝ ${name}\nՀեռախոս՝ ${phone}\nԲաժին՝ ${category}\nԸնտրված աշխատանք՝ ${selectedInput.value || 'Չկա'}\nՀաղորդագրություն՝ ${message}`;
     window.location.href = `mailto:Hushart@mail.ru?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });

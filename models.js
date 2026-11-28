@@ -1,12 +1,12 @@
 (() => {
-  const models = Array.isArray(window.HUSHSTONE_3D_MODELS) ? window.HUSHSTONE_3D_MODELS : [];
+  const models = Array.isArray(window.HUSHART_3D_MODELS) ? window.HUSHART_3D_MODELS : [];
   const grid = document.getElementById('models-grid');
   const filters = document.getElementById('model-filters');
   const dialog = document.getElementById('model-dialog');
   const empty = document.getElementById('models-empty');
   let visible = models.slice(), active = 0;
   const el = (tag, cls, text) => {const n=document.createElement(tag); if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
-  function mailto(m) {const subject=`HushArt Armenian Top Store — հարցում ${m.id}`; const body=`Բարև ձեզ, ցանկանում եմ տեղեկանալ հետևյալ նախագծի մասին։\nՄոդել՝ ${m.title}\nՀամար՝ ${m.id}\n\nԻմ անունը՝\nՀեռախոս՝`;return `mailto:Hushart@mail.ru?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;}
+  function mailto(m) {const subject=`HushArt — հարցում ${m.id}`; const body=`Բարև ձեզ, ցանկանում եմ տեղեկանալ հետևյալ նախագծի մասին։\nՄոդել՝ ${m.title}\nՀամար՝ ${m.id}\n\nԻմ անունը՝\nՀեռախոս՝`;return `mailto:Hushart@mail.ru?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;}
   function open(i){active=i;const m=visible[active];if(!m)return;document.getElementById('model-image').src=m.image;document.getElementById('model-image').alt=m.title;document.getElementById('model-id').textContent=m.id;document.getElementById('model-title').textContent=m.title;document.getElementById('model-description').textContent=m.description||'';document.getElementById('model-order').href=mailto(m);if(!dialog.open)dialog.showModal();}
   function move(n){if(visible.length)open((active+n+visible.length)%visible.length);}
   function render(type='Բոլորը'){

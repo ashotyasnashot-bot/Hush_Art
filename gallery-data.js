@@ -5,7 +5,7 @@
  * type դաշտը կամընտիր է. այն ավտոմատ ավելացնում է զտման կոճակ։
  * Մի օգտագործեք գոյություն չունեցող նկարների հասցեներ։
  */
-window.HUSHSTONE_GALLERIES = {
+window.HUSHART_GALLERIES = {
   monuments: [],
   khachkars: [],
   engraving: [],

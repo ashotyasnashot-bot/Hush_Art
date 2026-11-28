@@ -1,4 +1,4 @@
-# HushArt Armenian Top Store — website + Node.js backend
+# HushArt — website + Node.js backend
 
 ## Setup (Visual Studio Code)
 
@@ -39,7 +39,7 @@ Open `order.html` to submit a real order. A success message is shown **only afte
 - Add rate limiting/WAF and backups before production. This starter includes simple in-memory login attempt limiting but is not hardened for high-volume public deployment.
 - Deploy on a Node-capable host (not static-only hosting). Set PORT and environment variables in the host dashboard. Preserve the `data/` and `uploads/` folders on persistent storage.
 - Add the final domain to sitemap and canonical tags only after it is registered; this project intentionally does not invent a domain.
-- Replace third-party screenshot examples with licensed or original photos. Do not present demo imagery as completed HushArt Armenian Top Store work.
+- Replace third-party screenshot examples with licensed or original photos. Do not present demo imagery as completed HushArt work.
 
 ## Test checklist
 
@@ -49,3 +49,19 @@ Open `order.html` to submit a real order. A success message is shown **only afte
 4. Sign in at `/admin`, confirm the order appears, change its status and download the attachment.
 5. Add a work in admin and verify `portfolio.html` search, filters and `work.html` detail page.
 6. Test on mobile widths and desktop. Check developer console for errors.
+
+
+## GitHub Pages (ինտերնետ կայք)
+1. Create a repository on github.com (e.g. `hushart`), then in this folder:
+   ```bash
+   git init && git add . && git commit -m "HushArt website"
+   git branch -M main
+   git remote add origin https://github.com/YOUR_USERNAME/hushart.git
+   git push -u origin main
+   ```
+2. Repository -> Settings -> Pages -> Source: **GitHub Actions**.
+3. After ~1 minute the site is live at `https://YOUR_USERNAME.github.io/hushart/`.
+
+GitHub Pages is static only: the public pages, galleries and 3D catalog work; the order form falls back to e-mail (`Hushart@mail.ru`), and `/admin` is not published. For the full order system/admin run `npm start` or deploy `server.js` on a Node.js host.
+
+3D model docs: see `docs-3d-models.md`.
