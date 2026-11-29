@@ -1,0 +1,6 @@
+(()=>{const list=Array.isArray(window.HUSHART_STONES)?window.HUSHART_STONES:[];const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const grid=document.getElementById('stones-grid');
+if(grid&&list.length)grid.innerHTML=list.map(s=>`<article class="stone-card" id="${esc(String(s.code).toLowerCase())}"><div class="stone-visual">${s.image?`<img src="${esc(s.image)}" alt="${esc(s.name)}" loading="lazy">`:`<span class="stone-empty">${esc(s.name)}</span>`}</div><div class="stone-body"><span class="code-badge">Կոդ՝ ${esc(s.code)}</span><h2>${esc(s.name)}</h2><p>${esc(s.description||'Հարցրեք նմուշը, չափսերի հնարավորությունները և ժամկետները։')}</p><a class="btn primary" href="order.html?material=${encodeURIComponent(s.name)}&amp;stone=${encodeURIComponent(s.code)}">Պատվիրել այս քարով →</a></div></article>`).join('');
+const chips=document.getElementById('stone-chips');
+if(chips&&list.length){chips.innerHTML=list.map(s=>`<a href="stones.html#${esc(String(s.code).toLowerCase())}">${esc(s.code)} · ${esc(s.name)}</a>`).join('');const sec=document.getElementById('stones-section');if(sec)sec.hidden=false}
+const note=document.getElementById('stones-note');if(note&&list.length)note.hidden=false;})();

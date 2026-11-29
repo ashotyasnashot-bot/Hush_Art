@@ -1,0 +1,41 @@
+/* HushArt enhancements: bigger images, WhatsApp/Viber, codes, stones */
+.contact-fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:10px;z-index:60}
+.fab{display:flex;align-items:center;justify-content:center;gap:8px;min-width:52px;height:52px;border-radius:30px;color:#fff;text-decoration:none;font:700 13px system-ui,sans-serif;box-shadow:0 6px 18px #0004;padding:0 14px;transition:transform .2s}
+.fab:hover{transform:translateY(-2px)}.fab.wa{background:#25d366}.fab.vb{background:#7360f2}
+.fab span{display:none}@media(min-width:900px){.fab span{display:inline}}
+/* bigger images */
+.service-card img{height:210px}
+.gallery{grid-template-columns:repeat(2,1fr);gap:18px}.gallery-item{position:relative}.gallery-item img{height:340px}
+.work-code,.code-badge{display:inline-block;background:#76462d;color:#fff;border-radius:6px;font:700 12px/1 system-ui,sans-serif;letter-spacing:.5px;padding:6px 9px}
+.work-code{position:absolute;left:10px;bottom:10px}.code-badge{margin:0 16px 14px!important}
+.lb-code{text-align:center;color:#fff;font-weight:700;margin:8px 0 0}
+.home-model-preview{max-width:1180px;gap:24px}.home-model-preview a{aspect-ratio:1/1;background:#f6f2ec}.home-model-preview img{object-fit:contain}
+.models-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.model-image-button{background:#f6f2ec}.model-image-button img{aspect-ratio:1/1;object-fit:contain;padding:6px}
+.model-dialog,dialog.model-dialog{max-width:min(1250px,97vw)}.dialog-body{grid-template-columns:minmax(0,1.8fr) minmax(200px,1fr)}.dialog-body img{max-height:80vh;background:#f6f2ec}
+.extra-cards{grid-template-columns:repeat(3,minmax(0,1fr))}.extra-card img{aspect-ratio:4/3}
+#main-photo{width:100%;max-height:78vh;object-fit:contain;background:#f6f2ec;border-radius:12px}
+@media(max-width:1050px){.models-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.gallery{grid-template-columns:1fr}.gallery-item img{height:280px}.models-grid,.extra-cards{grid-template-columns:1fr}.service-card img{height:170px}}
+/* stones */
+.stones-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin:35px 0}
+.stone-card{background:#fff9f3;border:1px solid #e2d0bc;border-radius:16px;overflow:hidden;box-shadow:0 6px 24px #43291614}
+.stone-visual{position:relative;height:300px;overflow:hidden;background:#efe6da}.stone-empty{display:flex;align-items:center;justify-content:center;height:100%;color:#8b7260;font:700 22px 'Noto Serif Armenian',serif;text-align:center;padding:20px}
+.stone-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stone-body{padding:22px}.stone-body h2{font:700 24px 'Noto Serif Armenian',serif;margin:0 0 10px}.stone-body p{line-height:1.7;margin:10px 0 16px;color:#6c5648}
+.stone-body .code-badge{margin:0 0 6px!important;font-size:14px}.stone-note{font-size:12px;color:#846b5c}
+.stone-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 22px}.stone-chips a{background:#fff8f0;border:1px solid #bda188;border-radius:30px;padding:9px 16px;color:#593a2a;text-decoration:none;font-weight:700}
+@media(max-width:800px){.stones-grid{grid-template-columns:1fr}.stone-visual{height:230px}}
+
+.hs-gate{border:0;border-radius:14px;padding:26px;max-width:340px;width:92vw;background:#fff8f0;color:#38271d;box-shadow:0 14px 50px #0006}
+.hs-gate::backdrop{background:#17110de0}.hs-gate form{display:grid;gap:12px;position:relative}.hs-gate h2{margin:0;font:700 22px 'Noto Serif Armenian',serif}
+.hs-gate input{padding:12px;border:1px solid #d0b9a4;border-radius:8px;font:inherit}.hs-gate p{margin:0;min-height:18px;font-size:13px;color:#a33}
+.hs-gate-close{position:absolute;right:-8px;top:-14px;border:0;background:transparent;font-size:28px;cursor:pointer;color:#6c4229}
+
+.order-card{border:1px solid #e2d0bc;border-radius:12px;padding:14px;margin:0 0 14px;background:#fff}.order-card.is-new{border-color:#76462d;box-shadow:0 0 0 2px #76462d33}
+.order-card header{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:6px}.order-card p{margin:6px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.order-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.order-actions .btn{padding:9px 14px;font-size:13px}
+
+img[src$="vase-granite.jpg"]{object-fit:contain!important;background:#f6f2ec;padding:8px}
+
+.urn-card img{object-fit:contain!important;background:#f6f2ec;padding:10px}

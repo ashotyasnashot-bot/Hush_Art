@@ -1,0 +1,1 @@
+window.HUSHART_STONES = [];
