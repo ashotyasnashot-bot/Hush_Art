@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "ffeff82f-e9fb-46dc-a3c7-40f92219f1fd",
+    "title": "Ուղղահայաց",
+    "category": "monuments",
+    "code": "HU-01",
+    "material": "Գրանիտ",
+    "dimensions": "13 x 70 x 140",
+    "description": "",
+    "featured": false,
+    "images": [
+      "assets/images/works/e28e46f0-b6a7-44b8-b0f3-982e0215b0a2.jpg"
+    ]
+  }
+]
