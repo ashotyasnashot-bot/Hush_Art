@@ -76,5 +76,18 @@
     "images": [
       "assets/images/works/f3768095-f662-437b-bc3e-b1c84769452d.jpg"
     ]
+  },
+  {
+    "id": "525b79f1-d83f-4302-8ea3-1077a901357e",
+    "title": "Ուղղահայաց",
+    "category": "monuments",
+    "code": "HU-07",
+    "material": "Գրանիտ",
+    "dimensions": "60 x 120 x 12",
+    "description": "Հնդկական սև գրանիտ ծաղկանոցով",
+    "featured": false,
+    "images": [
+      "assets/images/works/806c7015-b13f-4649-a090-04392ce271a8.jpg"
+    ]
   }
 ]
