@@ -11,5 +11,18 @@
     "images": [
       "assets/images/works/e28e46f0-b6a7-44b8-b0f3-982e0215b0a2.jpg"
     ]
+  },
+  {
+    "id": "ce9d645b-0c1d-48b2-b51b-715642e883d1",
+    "title": "Ուղղահայաց",
+    "category": "monuments",
+    "code": "HU-02",
+    "material": "Գրանիտ",
+    "dimensions": "60 x 120 x 12",
+    "description": "",
+    "featured": false,
+    "images": [
+      "assets/images/works/291cff83-efb4-4347-8bbf-80eee97b79a1.png"
+    ]
   }
 ]
