@@ -89,5 +89,18 @@
     "images": [
       "assets/images/works/806c7015-b13f-4649-a090-04392ce271a8.jpg"
     ]
+  },
+  {
+    "id": "4f3b8429-6ab0-406e-91f5-70dc7a310694",
+    "title": "Հորիզոնական",
+    "category": "monuments",
+    "code": "HU-08",
+    "material": "Բազալտ",
+    "dimensions": "70 x 140",
+    "description": "Բազալտե հիմնական քար գրանիտե սալիկով",
+    "featured": false,
+    "images": [
+      "assets/images/works/84b5fa67-4daf-45c3-809a-6fcb702fe8ed.jpg"
+    ]
   }
 ]
